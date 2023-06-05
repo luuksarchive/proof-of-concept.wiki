@@ -29,3 +29,4 @@
 ## ✨ Extra's
 
 [🗒️ Notities](./notities)
+[🗣️ Briefing](./briefing)
