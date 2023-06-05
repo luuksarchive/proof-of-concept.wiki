@@ -1,15 +1,15 @@
 # Debriefing
 
 ## Inhoud
-1. [Contactgegevens](#Contactgegevens)
-2. [Achtergrond](#Achtergrond)
-3. [Opdracht](Opdracht)
-4. [Aanleiding](Aanleiding)
-5. [Doelstelling](Doelstelling)
-6. [Oplevering](Oplevering)
-7. [Voorwaarden](Voorwaarden)
-8. [Gebruikers](Gebruikers)
-9. [Relaties](Relaties)
+1. [Contactgegevens](#contactgegevens)
+2. [Achtergrond](#achtergrond)
+3. [Opdracht](#opdracht)
+4. [Aanleiding](#aanleiding)
+5. [Doelstelling](#doelstelling)
+6. [Oplevering](#oplevering)
+7. [Voorwaarden](#voorwaarden)
+8. [Gebruikers](#gebruikers)
+9. [Relaties](#relaties)
 
 ## Contactgegevens
 
