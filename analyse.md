@@ -1,5 +1,5 @@
 # 🔎 Analyse
 
-## 📅 05 juni 2023
+## 📅 03 juni 2023
 
-***
+Mogelijke planning:
