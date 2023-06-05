@@ -20,3 +20,4 @@ m.boddeus@omniplan.nl
 - Vraag naar assets.
 - Technieken die zij gebruiken? Zoals CDN's?
 - Waar moeten we extra aandacht aan besteden. Bijv performance en/of accessability?
+- Styleguide?
