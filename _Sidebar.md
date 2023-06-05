@@ -28,5 +28,5 @@
 
 ## ✨ Extra's
 
-[🗒️ Notities](./notities)
-[🗣️ Briefing](./briefing)
+[🗒️ Notities](./notities)  
+[🗣️ Briefing](./briefing)  
