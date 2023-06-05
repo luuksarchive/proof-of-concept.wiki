@@ -1,5 +1,5 @@
 # 🔎 Analyse
 
-## 📅 03 juni 2023
+## 📅 05 juni 2023
 
-Mogelijke planning:
+[Naar briefing](/briefing)
