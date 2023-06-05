@@ -13,3 +13,10 @@ m.boddeus@omniplan.nl
 ## Handige punten
 
 - [Versie op hun site](https://omniplan.nl/demo-aanvragen)
+
+## Vragen
+
+- Vraag over live versie. Moeten daar nog extra's aan toegevoegd worden?
+- Vraag naar assets.
+- Technieken die zij gebruiken? Zoals CDN's?
+- Waar moeten we extra aandacht aan besteden. Bijv performance en/of accessability?
