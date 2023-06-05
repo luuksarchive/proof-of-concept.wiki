@@ -21,6 +21,8 @@
 ## 👥 Team
 
 [👤 Luuk](https://github.com/luukbrauckmann)  
+[👤 Tobias](https://github.com/TobiasVr23)  
+[👤 Wesley](https://github.com/WesleySchorel)  
 
 ## 📞 Contactpersonen
 
