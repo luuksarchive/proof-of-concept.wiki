@@ -34,4 +34,4 @@
 
 [🗒️ Notities](./notities)  
 [🗣️ Briefing](./briefing)  
-[✍️ Debriefing](./debriefing)  [
+[✍️ Debriefing](./debriefing)  
