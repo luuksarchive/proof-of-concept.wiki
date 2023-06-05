@@ -1,5 +1,5 @@
 <h1>
-  <a href="https://github.com/luukbrauckmann/sprint-12-leertaak/wiki">
+  <a href="../wiki">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="">
       <img alt="logo" src="">
@@ -7,15 +7,15 @@
   </a>
 </h1>
 
-[🏠 Start](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/home)  
+[🏠 Start](./home)  
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analyse](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/analyse)  
-[🎨 Ontwerp](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/ontwerp)  
-[🏗️ Bouw](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/bouw)  
-[🌍 Integratie](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/integratie)  
-[🧪 Test](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/test)  
+[🔍 Analyse](./analyse)  
+[🎨 Ontwerp](./ontwerp)  
+[🏗️ Bouw](./bouw)  
+[🌍 Integratie](./integratie)  
+[🧪 Test](./test)  
 
 ## 👥 Team
 
@@ -27,4 +27,4 @@
 
 ## ✨ Extra's
 
-[🗒️ Notities](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/notities)
+[🗒️ Notities](./notities)
