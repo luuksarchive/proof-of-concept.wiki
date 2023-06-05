@@ -23,8 +23,8 @@
 
 ## 📞 Contactpersonen
 
-Maarten Boddeus  
-Matthijs Krempel  
+👤 Maarten Boddeus  
+👤 Matthijs Krempel  
 
 ## ✨ Extra's
 
