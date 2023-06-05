@@ -8,7 +8,6 @@ Omniplan is een personal finance platfrom. Zij geven financieel advies & bereken
 
 Maarten Boddeus  
 m.boddeus@omniplan.nl  
-0646612459
 
 Matthijs Krempel  
 
@@ -23,3 +22,11 @@ Matthijs Krempel
 - Technieken die zij gebruiken? Zoals CDN's?
 - Waar moeten we extra aandacht aan besteden. Bijv performance en/of accessability?
 - Styleguide?
+
+## Opdracht
+
+Frontend aanvragen aanmaken, overzicht, inzien, beoordelen.
+
+## Oplevering
+
+Donderdag 22 juli om 14:00 
