@@ -18,7 +18,7 @@ Contactpersonen
 Maarten Boddeus  
 m.boddeus@omniplan.nl
 
-Matthijs Krempel
+Matthijs Krempel  
 m.krempel@omniplan.nl
 
 Datum aanvraag  
