@@ -10,6 +10,8 @@ Maarten Boddeus
 m.boddeus@omniplan.nl  
 0646612459
 
+Matthijs Krempel  
+
 ## Handige punten
 
 - [Versie op hun site](https://omniplan.nl/demo-aanvragen)
