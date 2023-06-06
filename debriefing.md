@@ -60,7 +60,7 @@ Voor de opdracht is 56 uur beschikbaar. Dat zijn 7 dagen van 8 uur.
 
 ### Technieken & Expertises
 
-Voor deze opdracht maken wij gebruik van HTML, CSS & JavaScript. De website wordt server-side gerendered in NodeJS. Voor de routing gebruiken wij ExpressJS en voor de templating gebruiken wij EJS. Wij zullen data getten en posten van/naar de API die jullie voor ons ontwikkeld hebben. Wij hanteren de mobile-first principe. Dit houdt in dat wij beginnen met een mobiel design en dan werken naar grotere schermformaten.
+Voor deze opdracht maken wij gebruik van HTML, CSS & JavaScript. De website wordt server-side gerendered in NodeJS. Voor de routing gebruiken wij ExpressJS en voor de templating gebruiken wij EJS. Wij zullen data getten en posten van/naar de API die jullie voor ons ontwikkeld hebben. Wij hanteren het mobile-first principe. Dit houdt in dat wij beginnen met een mobiel ontwerp en dan werken naar grotere schermformaten.
 
 ## Gebruikers
 
