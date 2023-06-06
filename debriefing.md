@@ -55,7 +55,7 @@ Voor deze opdracht blijven wij bij de technieken waar wij ons afgelopen jaar in 
 
 ### Planning
 
-Voor deze opdracht hebben wij 3 weken. Elke week zullen wij een pagina ontwerpen, bouwen & opleveren in de volgorde van: aanvragen, inzien (lijst & detail) & beoordelen (goedkeuren of afkeueren). Elke vrijdag hebben wij een code & design review. 
+Voor deze opdracht hebben wij 3 weken. Elke week zullen wij een pagina ontwerpen, bouwen & opleveren in de volgorde van: aanvragen, inzien (lijst & detail) & beoordelen (goedkeuren of afkeuren). Elke vrijdag hebben wij een code & design review. 
 
 ### Budget
 
