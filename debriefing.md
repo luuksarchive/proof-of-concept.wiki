@@ -12,8 +12,6 @@
 
 ## Contactgegevens
 
-Contactpersonen  
-
 Maarten Boddeus  
 m.boddeus@omniplan.nl
 
