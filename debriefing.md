@@ -9,7 +9,6 @@
 6. [Oplevering](#oplevering)
 7. [Voorwaarden](#voorwaarden)
 8. [Gebruikers](#gebruikers)
-9. [Relaties](#relaties)
 
 ## Contactgegevens
 
