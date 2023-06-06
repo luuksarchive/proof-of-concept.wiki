@@ -64,4 +64,4 @@ Voor deze opdracht maken wij gebruik van HTML, CSS & JavaScript. De website word
 
 ## Gebruikers
 
-Het aanvraag formulier is gericht naar nieuwe klanten. Het inzien en beoordelen is alleen voor de medewerkers.
+Het aanvraagformulier is gericht naar nieuwe klanten. Het inzien en beoordelen is alleen voor de medewerkers.
