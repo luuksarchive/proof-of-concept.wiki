@@ -14,7 +14,7 @@ Sterke punten
 -- Focus op CSS
 
 - Wesley
--- HTML, CSS
+-- HTML, CSS, Ontwerpen
 
 - Tobias
 -- HTML, CSS, Schetsen
