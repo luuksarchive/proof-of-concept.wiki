@@ -16,9 +16,9 @@ Sterke punten
 - Wesley
 -- HTML, CSS
 
-Tobias
-- HTML, CSS, Schetsen
--- 
+- Tobias
+-- HTML, CSS, Schetsen
+
 
 - Luuk
 -- JavaScript, CSS
