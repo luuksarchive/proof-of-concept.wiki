@@ -27,7 +27,7 @@ Wij hebben als team gekeken naar de Defenition of Done van deze leertaak en hebb
 -De code staat op Github en heeft een live url
 
 
-
+## Team Canvas
 
 Ook zijn wij begonnen aan het maken van de team canvas waarin we alle doelen en regels hebben vastgesteld. 
 Deze is hieronder te vinden:
