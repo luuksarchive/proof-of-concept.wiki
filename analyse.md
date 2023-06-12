@@ -4,6 +4,8 @@
 
 [Naar briefing](./briefing)
 
+**Dit is onze User Story:** Als nieuwe klant van Omniplan wil ik een proeflicentie kunnen aanvragen. Als medewerker wil ik een lijst met aanvragen van proeflicentie kunnen inzien. Uit deze lijst wil ik een aanvraag kunnen beoordelen en deze goedkeuren of afkeuren.
+
 ## 📅 07 juni 2023
 
 Vandaag hebben we een stand-up gedaan. Wij hebben besproken wat iedereen sterke punten zijn hebben daarop afspraken gemaakt voor de takenverdeling. Wij hebben een projectboard aangemaakt en een paar user stories in gezet. Onder de user stories zijn tasks gekoppeld.
