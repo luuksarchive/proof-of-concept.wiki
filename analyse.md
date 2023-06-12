@@ -10,6 +10,8 @@
 
 Vandaag hebben we een stand-up gedaan. Wij hebben besproken wat iedereen sterke punten zijn hebben daarop afspraken gemaakt voor de takenverdeling. Wij hebben een projectboard aangemaakt en een paar user stories in gezet. Onder de user stories zijn tasks gekoppeld.
 
+Hier een link naar onze projectboard: https://github.com/users/luukbrauckmann/projects/4
+
 Wij hebben als team gekeken naar de Defenition of Done van deze leertaak en hebben alle punten doornomen:
 
 ## Defenition of Done
