@@ -10,7 +10,6 @@
 
 Vandaag hebben we een stand-up gedaan. Wij hebben besproken wat iedereen sterke punten zijn hebben daarop afspraken gemaakt voor de takenverdeling. Wij hebben een projectboard aangemaakt en een paar user stories in gezet. Onder de user stories zijn tasks gekoppeld.
 
-Hier een link naar onze projectboard: https://github.com/users/luukbrauckmann/projects/4
 
 Wij hebben als team gekeken naar de Defenition of Done van deze leertaak en hebben alle punten doornomen:
 
@@ -33,3 +32,7 @@ Deze is hieronder te vinden:
 [TeamcanvasOmniPlan.docx](https://github.com/luukbrauckmann/sprint-12-leertaak/files/11721178/TeamcanvasOmniPlan.docx)
 
 
+## Project board
+Na het maken van het team canvas en we een helder beeld hadden gekregen wie wat wou doen en wie waar goed in was zijn we alle taken gaan verdelen in het project board. Iedereen heeft hierin 1 of meer taken waar hij kan gaan werken. Deze houden we up-to-date tot het einde van deze sprint.
+
+Hier een link naar onze projectboard: https://github.com/users/luukbrauckmann/projects/4
