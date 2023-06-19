@@ -23,3 +23,9 @@ Vandaag heb ik het ontwerp voor de lijstpagina afgemaakt. Ik heb in de lijst wat
 Ik heb vandaag het ontwerp afgemaakt voor de detailpagin. In de foto zie je het ontwerp in verschillende schermgroottes. Mobile links, tablet in het midden en desktop rechts.
 
 ![Omniplan](https://github.com/luukbrauckmann/sprint-12-leertaak/assets/47314813/cdfcdfec-688b-4fc4-83d0-c97b4fe35532)
+
+## 📅 19 juni 2023
+
+Activity diagram voor de lijst pagina. Ik heb rekening gehouden met 3 states. Empty, ideal & error. Er is geen loading state, omdat de data server side gefetched wordt. Met behulp van deze diagram leg ik uit hoe de flow van de Node code loopt op de server en wat het resultaat is.
+
+![image](https://github.com/luukbrauckmann/sprint-12-leertaak/assets/47314813/b34e3170-c69e-4601-b704-97ca72994384)
