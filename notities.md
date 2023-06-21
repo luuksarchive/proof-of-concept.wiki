@@ -1,13 +1,13 @@
 # 🗒️ Notities
 
-Aandachtspunten
+## Aandachtspunten
 
 - Meer liefde in schetsen.
 - Maak wireflows, diagrams etc.
 - Testen, testen & testen.
 - Goede context bij foto's in de wiki en Readme.
 
-Sterke punten
+## Sterke punten
 
 - Mohamed
 -- Javascript, CSS
@@ -24,7 +24,7 @@ Sterke punten
 -- Schetsen, Diagrams maken, Testen, JavaScript
 
 
-Samenvatting samenwerking
+## Samenvatting samenwerking
 
 Ik vind dat de samenwerking een beetje moeizaam is gegaan. Ik had verwacht dat we in de eerste week al code zouden hebben om te testen en in de tweede week het allemaal af zou zijn. Dit was helaas niet het geval. Er kwam pas in de laatste week echt momentum in en dat vind ik zelf niet echt relaxed. Ik ben meer van het direct knallen en dan later lekker relaxen.
 
