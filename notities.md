@@ -23,6 +23,9 @@
 -- JavaScript, CSS
 -- Schetsen, Diagrams maken, Testen, JavaScript
 
+## Oplevering
+
+![MicrosoftTeams-image](https://github.com/luukbrauckmann/sprint-12-leertaak/assets/47314813/a11d246e-e70f-49f3-9f31-cf9a5ced22b9)
 
 ## Samenvatting samenwerking
 
